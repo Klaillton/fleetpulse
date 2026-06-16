@@ -1,0 +1,6 @@
+{
+  "sonarlint.connectedMode.project": {
+    "connectionId": "klaillton_brewer",
+    "projectKey": "Klaillton_fleetpulse"
+  }
+}
